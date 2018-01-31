@@ -18,3 +18,6 @@ Or install it yourself as:
     $ gem install Clomp
 
 Or install the latest build
+```ruby
+   gem 'Clomp', github: 'rubyrider/clomp'
+```
